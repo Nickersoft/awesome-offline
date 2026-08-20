@@ -2,7 +2,7 @@ Recently, big tech has seemed to become increasingly untrustworthy and unreliabl
 
 Well, you can't get anymore privacy-first than not connecting to the internet _at all_.
 
-It's also important to remember that just _having_ access to high-speed internet is sadly a privilege – not a right – for most people. As a result, I started compiling a list of offline-first alternatives to popular web software. 
+It's also important to remember that just _having_ access to high-speed internet is sadly a privilege – not a right – for most people. As a result, I started compiling a list of offline-first alternatives to popular web software. 
 
 Contributions welcome!
 
@@ -14,6 +14,7 @@ Contributions welcome!
 - [For Developers](#for-developers)
   - [StackOverflow](#stackoverflow)
   - [Google Fonts](#google-fonts)
+- [Text Processing & Note-Taking](#text-processing--note-taking)
 
 # For Everyone
 
@@ -47,6 +48,12 @@ Contributions welcome!
 | [Siyuan](https://b3log.org/siyuan/en/)       | Android, Linux, macOS, Windows              | Freemium | [Yes](https://github.com/siyuan-note/siyuan)  |  |
 | [Trillium](https://github.com/zadam/trilium) | Linux, macOS, Windows                       | Free     | [Yes](https://github.com/zadam/trilium)       |
 
+# Text Processing & Note-Taking
+
+| Name | Description | Platforms | Open Source? |
+| ---- | ----------- | --------- | ------------ |
+| [TopicSplit](https://github.com/andrwspt/topicsplit) | Free offline semantic text grouper — splits pasted text into topic segments by meaning. Obsidian/Logseq/Notion ready. | Web (offline-capable) | [Yes](https://github.com/andrwspt/topicsplit) |
+
 # For Developers
 
 ## StackOverflow
@@ -60,4 +67,4 @@ Contributions welcome!
 
 | Name                                  | Plaforms | Pricing | Open Source?                                    |
 | ------------------------------------- | -------- | ------- | ----------------------------------------------- |
-| [Fontsource](https://fontsource.org/) | Web      | Free    | [Yes](https://github.com/fontsource/fontsource) |  |
+| [Fontsource](https://fontsource.org/) | Web      | Free    | [Yes](https://github.com/fontsource/fontsource) |
