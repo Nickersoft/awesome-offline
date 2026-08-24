@@ -54,6 +54,7 @@ Contributions welcome!
 | ---- | ----------- | --------- | ------------ |
 | [TopicSplit](https://github.com/andrwspt/topicsplit) | Free offline semantic text grouper — splits pasted text into topic segments by meaning. Obsidian/Logseq/Notion ready. | Web (offline-capable) | [Yes](https://github.com/andrwspt/topicsplit) |
 | [Cold Email Grader](https://github.com/andrwspt/cold-email-grader) | Free offline cold email grader — paste your cold email, get a score out of 100 with actionable fixes. | Web (offline-capable) | [Yes](https://github.com/andrwspt/cold-email-grader) |
+| [Meeting Splitter](https://andrwspt.github.io/topicsplit/meeting-splitter.html) | Free offline meeting transcript splitter. Paste any Zoom/Teams/Meet transcript → get clean topic-segmented notes. 100% browser-based, no upload. | Web (offline-capable) | [Yes](https://github.com/andrwspt/topicsplit) |
 
 # For Developers
 
