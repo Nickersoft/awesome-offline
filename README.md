@@ -10,6 +10,7 @@ Contributions welcome!
   - [ChatGPT](#chatgpt)
   - [EverNote](#evernote)
   - [Figma](#figma)
+  - [Monkeytype](#monkeytype)
   - [Notion](#notion)
 - [For Developers](#for-developers)
   - [StackOverflow](#stackoverflow)
@@ -36,6 +37,12 @@ Contributions welcome!
 | [Affinity Designer](https://affinity.serif.com/en-us/designer)                                                                                         | iPadOS, macOS, Windows | Paid    | No                                                       |
 | [PenPot Desktop](https://sudovanilla.com/penpot-desktop/)<sup>[*](https://sudovanilla.com/code/Korbs/Penpot-Desktop/src/branch/main/docs/FAQ.md)</sup> | Linux, macOS, Windows  | Free    | [Yes](https://sudovanilla.com/code/Korbs/Penpot-Desktop) |
 | [Sketch](https://www.sketch.com/)                                                                                                                      | macOS                  | Paid    | No                                                       |
+
+## Monkeytype
+
+| Name                                                                     | Platforms | Pricing | Open Source?                                                                             |
+| ------------------------------------------------------------------------ | --------- | ------- | ---------------------------------------------------------------------------------------- |
+| [Monkeytype Offline](https://github.com/Morteza-NW/monkeytype-offline)   | Windows   | Free    | [Yes](https://github.com/Morteza-NW/monkeytype-offline)                                  |
 
 ## Notion
 
